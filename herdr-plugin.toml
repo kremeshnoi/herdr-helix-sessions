@@ -1,0 +1,21 @@
+id = "kremeshnoi.helix-sessions"
+name = "Helix Sessions"
+version = "0.1.0"
+min_herdr_version = "0.9.3"
+description = "Sidebar listing every Helix session across Herdr workspaces, with agent-style status dots"
+platforms = ["linux", "macos"]
+
+[[build]]
+command = ["cargo", "build", "--release", "--locked"]
+
+[[panes]]
+id = "sidebar"
+title = "\U000F0684 helix"
+placement = "split"
+command = ["target/release/herdr-helix-sessions", "sidebar"]
+
+[[actions]]
+id = "toggle"
+title = "Toggle helix sessions sidebar"
+contexts = ["workspace"]
+command = ["target/release/herdr-helix-sessions", "toggle"]
