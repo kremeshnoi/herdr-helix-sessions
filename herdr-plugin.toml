@@ -1,6 +1,6 @@
 id = "kremeshnoi.helix-sessions"
 name = "Helix Sessions"
-version = "0.1.0"
+version = "0.1.1"
 min_herdr_version = "0.9.3"
 description = "Sidebar listing every Helix session across Herdr workspaces, with agent-style status dots"
 platforms = ["linux", "macos"]

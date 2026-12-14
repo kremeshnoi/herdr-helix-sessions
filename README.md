@@ -48,7 +48,7 @@ Add this keybind to Herdr's `config.toml`, then run `herdr server reload-config`
 
 ```toml
 [[keys.command]]
-key = "prefix+shift+x"
+key = "prefix+f"
 type = "plugin_action"
 command = "kremeshnoi.helix-sessions.toggle"
 description = "helix sessions"
